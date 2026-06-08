@@ -277,11 +277,11 @@ use param
       do ielem=1,nelem
         !*** 2D: NNODE = 3 --> NNODE = 4 6 & 7
         if(refiType.eq.'PS')then
-          !Si quiero que el refinado PS parta tambien de cuadrados entonces primero debo poner las lineas
-          !de dividir un cuadrado en 4 triangulos (es decir abajo la que crea el criss-cross pero en lugar
-          !de dividir en 4, divido en 2 y con ello ya tendre triangulos que luego seguira en el ciclo !here
-          !que agregara 3 nodos mas y luego uno al centro es decir todo queda igual solo agregar aqui previ
-          !al primer ciclo do, el ciclo de dividir un cuadrado en dos elementos y ya
+        !Si quiero que el refinado PS parta tambien de cuadrados entonces primero debo poner las lineas
+        !de dividir un cuadrado en 4 triangulos (es decir abajo la que crea el criss-cross pero en lugar
+        !de dividir en 4, divido en 2 y con ello ya tendre triangulos que luego seguira en el ciclo !here
+        !que agregara 3 nodos mas y luego uno al centro es decir todo queda igual solo agregar aqui previ
+        !al primer ciclo do, el ciclo de dividir un cuadrado en dos elementos y ya
           if(ielem.eq.1)write(*,'(a)') 'Powell-Sabin refinement type selectd use triangle as a initial element'
           if(initnne.ne.3)then 
             write(*,'(a)') 'PS refinment not compatible with quadrilateral element'
