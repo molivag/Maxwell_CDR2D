@@ -27,7 +27,7 @@ program main_CDR3d
   
   !-----Input File
   call cpu_time(start)
-  name_inputFile = 'tMaxwelinputCDR.c' 
+  name_inputFile = 'tMaxwelinputCDR.io' 
   
   !--------------- Input Data ---------------!
   call inputData(name_inputFile, geometry_File)
